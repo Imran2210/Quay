@@ -22,6 +22,8 @@ import re
 import sys
 
 
+import utils.transport
+import utils.session
 def load_allowlist(path: str) -> set[str]:
     ids: set[str] = set()
     try:
